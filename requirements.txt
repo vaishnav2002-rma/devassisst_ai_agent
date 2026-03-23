@@ -1,0 +1,11 @@
+google-genai
+python-dotenv
+rich
+typer
+astor
+black
+autopep8
+pytest
+pydantic
+loguru
+tqdm
